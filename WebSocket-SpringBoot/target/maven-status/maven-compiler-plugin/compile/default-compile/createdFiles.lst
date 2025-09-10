@@ -1,0 +1,6 @@
+com\thegeekyasian\config\WebSocketConfig.class
+com\thegeekyasian\utils\MessageEncoder.class
+com\thegeekyasian\controllers\AppController.class
+com\thegeekyasian\utils\MessageDecoder.class
+com\thegeekyasian\sockets\Socket.class
+com\thegeekyasian\SocketsSpringApplication.class
